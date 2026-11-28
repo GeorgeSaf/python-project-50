@@ -66,3 +66,9 @@ Comparison of nested JSON and YAML files using the default stylish formatter.
 Comparison of nested JSON and YAML files using the plain formatter.
 
 [![Plain format demo](https://asciinema.org/a/6RhT6WZ1GqWGFJq3.svg)](https://asciinema.org/a/6RhT6WZ1GqWGFJq3)
+
+## JSON output format
+
+Structured JSON output for recursive comparison of JSON and YAML configuration files.
+
+[![JSON format demo](https://asciinema.org/a/6qrlQfExCOZ6CvuA.svg)](https://asciinema.org/a/6qrlQfExCOZ6CvuA)
