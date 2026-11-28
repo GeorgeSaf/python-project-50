@@ -54,3 +54,9 @@ cd python-project-50
 Сравнение конфигурационных файлов в форматах YAML и JSON, включая использование функции `generate_diff()`.
 
 [![Демонстрация Gendiff YAML](https://asciinema.org/a/ZtbHe6mzREiXuPZa.svg)](https://asciinema.org/a/ZtbHe6mzREiXuPZa)
+
+## Recursive comparison (stylish)
+
+Comparison of nested JSON and YAML files using the default stylish formatter.
+
+[![Recursive Gendiff demo](https://asciinema.org/a/0SFO795q94MFlDZp.svg)](https://asciinema.org/a/0SFO795q94MFlDZp)
