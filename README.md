@@ -60,3 +60,9 @@ cd python-project-50
 Comparison of nested JSON and YAML files using the default stylish formatter.
 
 [![Recursive Gendiff demo](https://asciinema.org/a/0SFO795q94MFlDZp.svg)](https://asciinema.org/a/0SFO795q94MFlDZp)
+
+## Plain output format
+
+Comparison of nested JSON and YAML files using the plain formatter.
+
+[![Plain format demo](https://asciinema.org/a/6RhT6WZ1GqWGFJq3.svg)](https://asciinema.org/a/6RhT6WZ1GqWGFJq3)
